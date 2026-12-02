@@ -1,0 +1,31 @@
+{
+  "old_cloud_mapped_to": "non_smoke",
+  "old_train_counts": {
+    "non_smoke": 515,
+    "smoke": 560
+  },
+  "old_val_counts": {
+    "non_smoke": 110,
+    "smoke": 120
+  },
+  "hard_all_counts": {
+    "non_smoke": 37,
+    "smoke": 39
+  },
+  "hard_train_counts": {
+    "non_smoke": 31,
+    "smoke": 33
+  },
+  "hard_val_counts": {
+    "non_smoke": 6,
+    "smoke": 6
+  },
+  "final_train_counts": {
+    "non_smoke": 546,
+    "smoke": 593
+  },
+  "final_val_counts": {
+    "non_smoke": 116,
+    "smoke": 126
+  }
+}

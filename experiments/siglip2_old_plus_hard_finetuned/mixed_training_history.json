@@ -1,0 +1,347 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.5401124039483343,
+    "train_acc": 0.9780509218612818,
+    "val_loss": 0.5182298439100754,
+    "val_acc": 0.9628099173553719,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          4,
+          122
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.4965546112556642,
+    "train_acc": 0.9798068481123793,
+    "val_loss": 0.4968659330990689,
+    "val_acc": 0.9628099173553719,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          110,
+          6
+        ],
+        [
+          3,
+          123
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.4822477571947518,
+    "train_acc": 0.9806848112379281,
+    "val_loss": 0.49150195545401454,
+    "val_acc": 0.9586776859504132,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          5,
+          121
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.4766874015854575,
+    "train_acc": 0.9824407374890255,
+    "val_loss": 0.48641770831809555,
+    "val_acc": 0.9628099173553719,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          110,
+          6
+        ],
+        [
+          3,
+          123
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.4743225888739143,
+    "train_acc": 0.9815627743634767,
+    "val_loss": 0.4863010726191781,
+    "val_acc": 0.9628099173553719,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          112,
+          4
+        ],
+        [
+          5,
+          121
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.4724995632303504,
+    "train_acc": 0.9824407374890255,
+    "val_loss": 0.48176210576837714,
+    "val_acc": 0.9669421487603306,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          3,
+          123
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.47025289194849734,
+    "train_acc": 0.9859525899912204,
+    "val_loss": 0.4820123282838459,
+    "val_acc": 0.9628099173553719,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          112,
+          4
+        ],
+        [
+          5,
+          121
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.4686169828156613,
+    "train_acc": 0.9894644424934153,
+    "val_loss": 0.4844642335718328,
+    "val_acc": 0.9545454545454546,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          112,
+          4
+        ],
+        [
+          7,
+          119
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.46752842339745104,
+    "train_acc": 0.9894644424934153,
+    "val_loss": 0.479831465758568,
+    "val_acc": 0.9669421487603306,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          3,
+          123
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.46634217672854583,
+    "train_acc": 0.9894644424934153,
+    "val_loss": 0.4822805398259281,
+    "val_acc": 0.9586776859504132,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          113,
+          3
+        ],
+        [
+          7,
+          119
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.4659181988166025,
+    "train_acc": 0.990342405618964,
+    "val_loss": 0.48116233526182567,
+    "val_acc": 0.9586776859504132,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          5,
+          121
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.4648109492081315,
+    "train_acc": 0.9912203687445127,
+    "val_loss": 0.47936719902290786,
+    "val_acc": 0.9628099173553719,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          4,
+          122
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.4640487149109225,
+    "train_acc": 0.9912203687445127,
+    "val_loss": 0.48007301924642454,
+    "val_acc": 0.9586776859504132,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          5,
+          121
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.46351900916543315,
+    "train_acc": 0.9920983318700615,
+    "val_loss": 0.4776459087517636,
+    "val_acc": 0.9669421487603306,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          3,
+          123
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.46284370659421264,
+    "train_acc": 0.9920983318700615,
+    "val_loss": 0.48044696524123515,
+    "val_acc": 0.9586776859504132,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          111,
+          5
+        ],
+        [
+          5,
+          121
+        ]
+      ]
+    }
+  }
+]
