@@ -1,0 +1,23 @@
+{
+  "stage": "ROUND 02 / STAGE B / MIXED CONSOLIDATION",
+  "start_model": "/app/continuous_output/round_02/hard_only/best_model",
+  "best_model": "/app/continuous_output/round_02/mixed/best_model",
+  "best_epoch": 8,
+  "best_val_loss": 0.4815230574391105,
+  "train_counts": {
+    "non_smoke": 567,
+    "smoke": 705,
+    "total": 1272
+  },
+  "val_counts": {
+    "non_smoke": 121,
+    "smoke": 154,
+    "total": 275
+  },
+  "learning_rate": 5e-06,
+  "max_epochs": 15,
+  "patience": 4,
+  "batch_size": 16,
+  "weight_decay": 0.0001,
+  "trainable_parameters": 14177280
+}

@@ -1,0 +1,1020 @@
+{
+  "purpose": "previous final weight + this round hard_train only",
+  "training_data": "this round Hard Train (80%) only",
+  "validation_data": "this round Hard Val (20%) only",
+  "hard_train_counts": {
+    "non_smoke": 21,
+    "smoke": 112,
+    "total": 133
+  },
+  "hard_val_counts": {
+    "non_smoke": 5,
+    "smoke": 28,
+    "total": 33
+  },
+  "old_val_monitor_counts": {
+    "non_smoke": 110,
+    "smoke": 120,
+    "total": 230
+  },
+  "train_samples": [
+    {
+      "key": "smoke|1120706_3_2447-1.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2447-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2447-1.jpg"
+    },
+    {
+      "key": "smoke|2025_10_28_16_51_12_12_31_251.jpg",
+      "label": "smoke",
+      "filename": "2025_10_28_16_51_12_12_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_10_28_16_51_12_12_31_251.jpg"
+    },
+    {
+      "key": "smoke|1226_7633.jpg",
+      "label": "smoke",
+      "filename": "1226_7633.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_7633.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2298.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2298.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2298.jpg"
+    },
+    {
+      "key": "smoke|2023-11-20-16-01-14-01_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-11-20-16-01-14-01_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-20-16-01-14-01_28_216.jpg"
+    },
+    {
+      "key": "non_smoke|112011017_169_7735.jpg",
+      "label": "non_smoke",
+      "filename": "112011017_169_7735.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/112011017_169_7735.jpg"
+    },
+    {
+      "key": "smoke|2023-11-30-10-14-45-01_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-11-30-10-14-45-01_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-30-10-14-45-01_28_216.jpg"
+    },
+    {
+      "key": "smoke|1120706_4_0258.jpg",
+      "label": "smoke",
+      "filename": "1120706_4_0258.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_4_0258.jpg"
+    },
+    {
+      "key": "smoke|2025_07_08_13_41_39_07_31_251.jpg",
+      "label": "smoke",
+      "filename": "2025_07_08_13_41_39_07_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_07_08_13_41_39_07_31_251.jpg"
+    },
+    {
+      "key": "smoke|2023-10-24-12-26-15_16_110.jpg",
+      "label": "smoke",
+      "filename": "2023-10-24-12-26-15_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-24-12-26-15_16_110.jpg"
+    },
+    {
+      "key": "non_smoke|112011017_3_6369.jpg",
+      "label": "non_smoke",
+      "filename": "112011017_3_6369.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/112011017_3_6369.jpg"
+    },
+    {
+      "key": "smoke|1120706_77_1063.jpg",
+      "label": "smoke",
+      "filename": "1120706_77_1063.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_77_1063.jpg"
+    },
+    {
+      "key": "smoke|1120906_169_0860.jpg",
+      "label": "smoke",
+      "filename": "1120906_169_0860.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120906_169_0860.jpg"
+    },
+    {
+      "key": "smoke|2025_02_18_07_57_43_52_145-1.jpg",
+      "label": "smoke",
+      "filename": "2025_02_18_07_57_43_52_145-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_02_18_07_57_43_52_145-1.jpg"
+    },
+    {
+      "key": "smoke|1120706_4_0188.jpg",
+      "label": "smoke",
+      "filename": "1120706_4_0188.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_4_0188.jpg"
+    },
+    {
+      "key": "smoke|2023-09-23-08-19-34-011_19_158.jpg",
+      "label": "smoke",
+      "filename": "2023-09-23-08-19-34-011_19_158.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-09-23-08-19-34-011_19_158.jpg"
+    },
+    {
+      "key": "smoke|2024_09_09_05_33_51_18_213.jpg",
+      "label": "smoke",
+      "filename": "2024_09_09_05_33_51_18_213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_09_09_05_33_51_18_213.jpg"
+    },
+    {
+      "key": "smoke|2023-10-25-07-08-30-011_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-10-25-07-08-30-011_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-25-07-08-30-011_31_251.jpg"
+    },
+    {
+      "key": "smoke|NVR-111_ch1_20260129075743_20260129080227_0108-1.jpg",
+      "label": "smoke",
+      "filename": "NVR-111_ch1_20260129075743_20260129080227_0108-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/NVR-111_ch1_20260129075743_20260129080227_0108-1.jpg"
+    },
+    {
+      "key": "smoke|2023-12-05-09-55-31-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-05-09-55-31-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-05-09-55-31-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2024_08_30_06_42_26_28_216.jpg",
+      "label": "smoke",
+      "filename": "2024_08_30_06_42_26_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_08_30_06_42_26_28_216.jpg"
+    },
+    {
+      "key": "smoke|2023-12-23-09-52-25_01-31_250.jpg",
+      "label": "smoke",
+      "filename": "2023-12-23-09-52-25_01-31_250.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-23-09-52-25_01-31_250.jpg"
+    },
+    {
+      "key": "smoke|2023-11-16-08-19-31-01_16_110.jpg",
+      "label": "smoke",
+      "filename": "2023-11-16-08-19-31-01_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-16-08-19-31-01_16_110.jpg"
+    },
+    {
+      "key": "smoke|2023-12-18-10-09-14-01_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-12-18-10-09-14-01_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-18-10-09-14-01_31_251.jpg"
+    },
+    {
+      "key": "smoke|2023-12-01-15-16-10-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-01-15-16-10-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-01-15-16-10-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2116.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2116.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2116.jpg"
+    },
+    {
+      "key": "smoke|1120906_4_2332.jpg",
+      "label": "smoke",
+      "filename": "1120906_4_2332.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120906_4_2332.jpg"
+    },
+    {
+      "key": "smoke|2024_11_08_15_33_40_17_164.jpg",
+      "label": "smoke",
+      "filename": "2024_11_08_15_33_40_17_164.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_11_08_15_33_40_17_164.jpg"
+    },
+    {
+      "key": "smoke|1226_2979.jpg",
+      "label": "smoke",
+      "filename": "1226_2979.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_2979.jpg"
+    },
+    {
+      "key": "smoke|2023-10-11-09-55-56-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-11-09-55-56-011_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-11-09-55-56-011_28_216.jpg"
+    },
+    {
+      "key": "smoke|2025_10_29_12_41_41_12_28_216.jpg",
+      "label": "smoke",
+      "filename": "2025_10_29_12_41_41_12_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_10_29_12_41_41_12_28_216.jpg"
+    },
+    {
+      "key": "non_smoke|2025_05_11_11_13_26_07_40_1.jpg",
+      "label": "non_smoke",
+      "filename": "2025_05_11_11_13_26_07_40_1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_05_11_11_13_26_07_40_1.jpg"
+    },
+    {
+      "key": "smoke|2025_09_22_09_48_15_11_28_216.jpg",
+      "label": "smoke",
+      "filename": "2025_09_22_09_48_15_11_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_09_22_09_48_15_11_28_216.jpg"
+    },
+    {
+      "key": "smoke|2024_10_02_11_55_32_28_216.jpg",
+      "label": "smoke",
+      "filename": "2024_10_02_11_55_32_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_10_02_11_55_32_28_216.jpg"
+    },
+    {
+      "key": "smoke|2024-01-05-12-02-15-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2024-01-05-12-02-15-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024-01-05-12-02-15-01_18-213.jpg"
+    },
+    {
+      "key": "non_smoke|2024_09_03_08_42_51_19_24.jpg",
+      "label": "non_smoke",
+      "filename": "2024_09_03_08_42_51_19_24.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2024_09_03_08_42_51_19_24.jpg"
+    },
+    {
+      "key": "smoke|2023-11-19-09-28-10-01_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-11-19-09-28-10-01_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-19-09-28-10-01_28_216.jpg"
+    },
+    {
+      "key": "non_smoke|2025_04_05_09_02_13_07_16_242.jpg",
+      "label": "non_smoke",
+      "filename": "2025_04_05_09_02_13_07_16_242.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_04_05_09_02_13_07_16_242.jpg"
+    },
+    {
+      "key": "smoke|2023-12-02-06-17-36-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-02-06-17-36-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-02-06-17-36-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|1120906_3_1512.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1512.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120906_3_1512.jpg"
+    },
+    {
+      "key": "smoke|2025_02_15_12_54_59_52_145.jpg",
+      "label": "smoke",
+      "filename": "2025_02_15_12_54_59_52_145.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_02_15_12_54_59_52_145.jpg"
+    },
+    {
+      "key": "smoke|2024_11_20_06_13_58_31_249.jpg",
+      "label": "smoke",
+      "filename": "2024_11_20_06_13_58_31_249.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_11_20_06_13_58_31_249.jpg"
+    },
+    {
+      "key": "smoke|112011017_77_4311.jpg",
+      "label": "smoke",
+      "filename": "112011017_77_4311.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/112011017_77_4311.jpg"
+    },
+    {
+      "key": "smoke|2026_04_01_08_36_31_77.jpg",
+      "label": "smoke",
+      "filename": "2026_04_01_08_36_31_77.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2026_04_01_08_36_31_77.jpg"
+    },
+    {
+      "key": "smoke|2025_02_18_07_57_43_52_145.jpg",
+      "label": "smoke",
+      "filename": "2025_02_18_07_57_43_52_145.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_02_18_07_57_43_52_145.jpg"
+    },
+    {
+      "key": "non_smoke|2025_01_05_09_22_49_07_19_3.jpg",
+      "label": "non_smoke",
+      "filename": "2025_01_05_09_22_49_07_19_3.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_01_05_09_22_49_07_19_3.jpg"
+    },
+    {
+      "key": "non_smoke|1120706_77_1510.jpg",
+      "label": "non_smoke",
+      "filename": "1120706_77_1510.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/1120706_77_1510.jpg"
+    },
+    {
+      "key": "smoke|1226_4548.jpg",
+      "label": "smoke",
+      "filename": "1226_4548.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_4548.jpg"
+    },
+    {
+      "key": "smoke|1226_7246.jpg",
+      "label": "smoke",
+      "filename": "1226_7246.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_7246.jpg"
+    },
+    {
+      "key": "smoke|112011017_4_7491.jpg",
+      "label": "smoke",
+      "filename": "112011017_4_7491.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/112011017_4_7491.jpg"
+    },
+    {
+      "key": "smoke|2023-10-09-05-51-12-011_28_216-1.jpg",
+      "label": "smoke",
+      "filename": "2023-10-09-05-51-12-011_28_216-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-09-05-51-12-011_28_216-1.jpg"
+    },
+    {
+      "key": "smoke|2023-11-30-10-14-45-01_28_216_1.jpg",
+      "label": "smoke",
+      "filename": "2023-11-30-10-14-45-01_28_216_1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-30-10-14-45-01_28_216_1.jpg"
+    },
+    {
+      "key": "smoke|2023-12-09-07-03-05-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-09-07-03-05-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-09-07-03-05-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2025_09_02_12_10_47_10_28_216.jpg",
+      "label": "smoke",
+      "filename": "2025_09_02_12_10_47_10_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_09_02_12_10_47_10_28_216.jpg"
+    },
+    {
+      "key": "non_smoke|2025_11_16_15_31_05_12_43_243.jpg",
+      "label": "non_smoke",
+      "filename": "2025_11_16_15_31_05_12_43_243.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_11_16_15_31_05_12_43_243.jpg"
+    },
+    {
+      "key": "smoke|2023-11-11-09-50-09-01_16_110.jpg",
+      "label": "smoke",
+      "filename": "2023-11-11-09-50-09-01_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-11-09-50-09-01_16_110.jpg"
+    },
+    {
+      "key": "smoke|2025_01_17_12_17_15_52_145.jpg",
+      "label": "smoke",
+      "filename": "2025_01_17_12_17_15_52_145.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_01_17_12_17_15_52_145.jpg"
+    },
+    {
+      "key": "non_smoke|2025_10_30_08_15_59_12_17_166.jpg",
+      "label": "non_smoke",
+      "filename": "2025_10_30_08_15_59_12_17_166.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_10_30_08_15_59_12_17_166.jpg"
+    },
+    {
+      "key": "smoke|2024-07-17-10-45-07_28_216-1.jpg",
+      "label": "smoke",
+      "filename": "2024-07-17-10-45-07_28_216-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024-07-17-10-45-07_28_216-1.jpg"
+    },
+    {
+      "key": "smoke|2023-12-03-08-52-05-01_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-12-03-08-52-05-01_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-03-08-52-05-01_31_251.jpg"
+    },
+    {
+      "key": "smoke|2023-11-25-08-00-31-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-11-25-08-00-31-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-25-08-00-31-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2023-11-30-14-44-29-01_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-11-30-14-44-29-01_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-30-14-44-29-01_31_251.jpg"
+    },
+    {
+      "key": "smoke|2025_07_01_05_58_12_07_52_145.jpg",
+      "label": "smoke",
+      "filename": "2025_07_01_05_58_12_07_52_145.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_07_01_05_58_12_07_52_145.jpg"
+    },
+    {
+      "key": "non_smoke|2026_04_01_10_57_58_061.jpg",
+      "label": "non_smoke",
+      "filename": "2026_04_01_10_57_58_061.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2026_04_01_10_57_58_061.jpg"
+    },
+    {
+      "key": "smoke|2023-11-25-08-00-31-01_18-213-1.jpg",
+      "label": "smoke",
+      "filename": "2023-11-25-08-00-31-01_18-213-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-25-08-00-31-01_18-213-1.jpg"
+    },
+    {
+      "key": "smoke|2023-12-16-11-04-51-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-16-11-04-51-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-16-11-04-51-01_18-213.jpg"
+    },
+    {
+      "key": "non_smoke|2025_05_11_14_13_29_07_40_1.jpg",
+      "label": "non_smoke",
+      "filename": "2025_05_11_14_13_29_07_40_1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_05_11_14_13_29_07_40_1.jpg"
+    },
+    {
+      "key": "smoke|2023-10-30-12-43-57_011-18_213.jpg",
+      "label": "smoke",
+      "filename": "2023-10-30-12-43-57_011-18_213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-30-12-43-57_011-18_213.jpg"
+    },
+    {
+      "key": "smoke|2023-10-09-05-51-12-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-09-05-51-12-011_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-09-05-51-12-011_28_216.jpg"
+    },
+    {
+      "key": "smoke|1120706_169_1979.jpg",
+      "label": "smoke",
+      "filename": "1120706_169_1979.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_169_1979.jpg"
+    },
+    {
+      "key": "smoke|2023-12-20-15-46-46-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-20-15-46-46-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-20-15-46-46-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2024-07-18-05-46-06_28_216.jpg",
+      "label": "smoke",
+      "filename": "2024-07-18-05-46-06_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024-07-18-05-46-06_28_216.jpg"
+    },
+    {
+      "key": "smoke|2023-10-10-10-23-46-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-10-10-23-46-011_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-10-10-23-46-011_28_216.jpg"
+    },
+    {
+      "key": "smoke|2023-11-19-09-28-10-01_28_216-2.jpg",
+      "label": "smoke",
+      "filename": "2023-11-19-09-28-10-01_28_216-2.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-19-09-28-10-01_28_216-2.jpg"
+    },
+    {
+      "key": "smoke|2023-11-16-09-49-43-01_16_110.jpg",
+      "label": "smoke",
+      "filename": "2023-11-16-09-49-43-01_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-16-09-49-43-01_16_110.jpg"
+    },
+    {
+      "key": "non_smoke|2025_05_29_18_19_36_07_31_248.jpg",
+      "label": "non_smoke",
+      "filename": "2025_05_29_18_19_36_07_31_248.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_05_29_18_19_36_07_31_248.jpg"
+    },
+    {
+      "key": "smoke|1226_7818.jpg",
+      "label": "smoke",
+      "filename": "1226_7818.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_7818.jpg"
+    },
+    {
+      "key": "non_smoke|2023-11-14-08-22-17-01_18-213-1.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-14-08-22-17-01_18-213-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2023-11-14-08-22-17-01_18-213-1.jpg"
+    },
+    {
+      "key": "smoke|2023-11-08-08-27-54-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-11-08-08-27-54-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-08-08-27-54-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2023-11-27-09-05-25-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-11-27-09-05-25-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-27-09-05-25-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2171.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2171.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2171.jpg"
+    },
+    {
+      "key": "smoke|2023-12-13-09-45-02-01_16_110.jpg",
+      "label": "smoke",
+      "filename": "2023-12-13-09-45-02-01_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-13-09-45-02-01_16_110.jpg"
+    },
+    {
+      "key": "smoke|2024_11_08_15_58_56_18_213.jpg",
+      "label": "smoke",
+      "filename": "2024_11_08_15_58_56_18_213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_11_08_15_58_56_18_213.jpg"
+    },
+    {
+      "key": "smoke|2023-11-29-15-42-10-01_16_110.jpg",
+      "label": "smoke",
+      "filename": "2023-11-29-15-42-10-01_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-29-15-42-10-01_16_110.jpg"
+    },
+    {
+      "key": "non_smoke|1120706_77_1417.jpg",
+      "label": "non_smoke",
+      "filename": "1120706_77_1417.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/1120706_77_1417.jpg"
+    },
+    {
+      "key": "non_smoke|2024-07-02-09-19-09_07_31_249.jpg",
+      "label": "non_smoke",
+      "filename": "2024-07-02-09-19-09_07_31_249.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2024-07-02-09-19-09_07_31_249.jpg"
+    },
+    {
+      "key": "smoke|2026_07_01_09_33_40_089-1.jpg",
+      "label": "smoke",
+      "filename": "2026_07_01_09_33_40_089-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2026_07_01_09_33_40_089-1.jpg"
+    },
+    {
+      "key": "smoke|2023-12-02-06-47-36-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-02-06-47-36-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-02-06-47-36-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2023-11-21-12-32-49-01_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-11-21-12-32-49-01_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-21-12-32-49-01_31_251.jpg"
+    },
+    {
+      "key": "non_smoke|1120906_77_3129.jpg",
+      "label": "non_smoke",
+      "filename": "1120906_77_3129.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/1120906_77_3129.jpg"
+    },
+    {
+      "key": "smoke|2023-12-08-08-00-28-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-08-08-00-28-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-08-08-00-28-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|NVR-111_ch1_20260831053936_20260831054838_000250.5s.jpg",
+      "label": "smoke",
+      "filename": "NVR-111_ch1_20260831053936_20260831054838_000250.5s.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/NVR-111_ch1_20260831053936_20260831054838_000250.5s.jpg"
+    },
+    {
+      "key": "smoke|2023-11-25-11-30-58-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-11-25-11-30-58-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-25-11-30-58-01_18-213.jpg"
+    },
+    {
+      "key": "non_smoke|2023-11-29-08-40-04-01_18-213.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-29-08-40-04-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2023-11-29-08-40-04-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|1226_2778.jpg",
+      "label": "smoke",
+      "filename": "1226_2778.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_2778.jpg"
+    },
+    {
+      "key": "smoke|2023-10-22-10-07-26-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-22-10-07-26-011_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-22-10-07-26-011_28_216.jpg"
+    },
+    {
+      "key": "non_smoke|2023-11-27-14-05-52-01_18-213.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-27-14-05-52-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2023-11-27-14-05-52-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2026_09_01_12_51_06_089-2.jpg",
+      "label": "smoke",
+      "filename": "2026_09_01_12_51_06_089-2.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2026_09_01_12_51_06_089-2.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2447.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2447.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2447.jpg"
+    },
+    {
+      "key": "non_smoke|2024-07-07-06-11-31_07_31_253.jpg",
+      "label": "non_smoke",
+      "filename": "2024-07-07-06-11-31_07_31_253.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2024-07-07-06-11-31_07_31_253.jpg"
+    },
+    {
+      "key": "smoke|2024-07-05-18-55-47_07_31_249.jpg",
+      "label": "smoke",
+      "filename": "2024-07-05-18-55-47_07_31_249.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024-07-05-18-55-47_07_31_249.jpg"
+    },
+    {
+      "key": "smoke|1226_1079-1.jpg",
+      "label": "smoke",
+      "filename": "1226_1079-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_1079-1.jpg"
+    },
+    {
+      "key": "smoke|2024_10_12_10_08_45_18_213.jpg",
+      "label": "smoke",
+      "filename": "2024_10_12_10_08_45_18_213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_10_12_10_08_45_18_213.jpg"
+    },
+    {
+      "key": "smoke|2023-11-29-09-41-41-01_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-11-29-09-41-41-01_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-29-09-41-41-01_31_251.jpg"
+    },
+    {
+      "key": "smoke|2024_11_08_15_33_40_17_164-1.jpg",
+      "label": "smoke",
+      "filename": "2024_11_08_15_33_40_17_164-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_11_08_15_33_40_17_164-1.jpg"
+    },
+    {
+      "key": "smoke|2025_01_02_06_57_46_07_31_248.jpg",
+      "label": "smoke",
+      "filename": "2025_01_02_06_57_46_07_31_248.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_01_02_06_57_46_07_31_248.jpg"
+    },
+    {
+      "key": "smoke|2023-10-31-10-46-33-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-31-10-46-33-011_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-31-10-46-33-011_28_216.jpg"
+    },
+    {
+      "key": "smoke|2024_08_30_06_42_26_28_216-2.jpg",
+      "label": "smoke",
+      "filename": "2024_08_30_06_42_26_28_216-2.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_08_30_06_42_26_28_216-2.jpg"
+    },
+    {
+      "key": "smoke|2025_07_02_07_02_39_07_18_213.jpg",
+      "label": "smoke",
+      "filename": "2025_07_02_07_02_39_07_18_213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_07_02_07_02_39_07_18_213.jpg"
+    },
+    {
+      "key": "smoke|2023-12-03-09-19-56-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-03-09-19-56-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-03-09-19-56-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2342.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2342.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2342.jpg"
+    },
+    {
+      "key": "smoke|1226_7955.jpg",
+      "label": "smoke",
+      "filename": "1226_7955.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_7955.jpg"
+    },
+    {
+      "key": "smoke|2023-11-27-09-05-25-01_18-213-1.jpg",
+      "label": "smoke",
+      "filename": "2023-11-27-09-05-25-01_18-213-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-27-09-05-25-01_18-213-1.jpg"
+    },
+    {
+      "key": "smoke|2026_09_01_12_51_06_089.jpg",
+      "label": "smoke",
+      "filename": "2026_09_01_12_51_06_089.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2026_09_01_12_51_06_089.jpg"
+    },
+    {
+      "key": "smoke|2026_07_01_09_33_40_089.jpg",
+      "label": "smoke",
+      "filename": "2026_07_01_09_33_40_089.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2026_07_01_09_33_40_089.jpg"
+    },
+    {
+      "key": "smoke|1226_3833.jpg",
+      "label": "smoke",
+      "filename": "1226_3833.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_3833.jpg"
+    },
+    {
+      "key": "smoke|1120906_77_3542.jpg",
+      "label": "smoke",
+      "filename": "1120906_77_3542.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120906_77_3542.jpg"
+    },
+    {
+      "key": "smoke|2023-12-02-09-17-49-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-02-09-17-49-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-02-09-17-49-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|2023-12-22-09-19-35_01-31_250.jpg",
+      "label": "smoke",
+      "filename": "2023-12-22-09-19-35_01-31_250.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-22-09-19-35_01-31_250.jpg"
+    },
+    {
+      "key": "smoke|2024-07-17-10-45-07_28_216.jpg",
+      "label": "smoke",
+      "filename": "2024-07-17-10-45-07_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024-07-17-10-45-07_28_216.jpg"
+    },
+    {
+      "key": "smoke|2023-12-04-08-52-27-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-04-08-52-27-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-04-08-52-27-01_18-213.jpg"
+    },
+    {
+      "key": "non_smoke|2023-11-14-08-22-17-01_18-213.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-14-08-22-17-01_18-213.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2023-11-14-08-22-17-01_18-213.jpg"
+    },
+    {
+      "key": "smoke|NVR-111_ch1_20260129075743_20260129080227_0108.jpg",
+      "label": "smoke",
+      "filename": "NVR-111_ch1_20260129075743_20260129080227_0108.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/NVR-111_ch1_20260129075743_20260129080227_0108.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2210.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2210.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2210.jpg"
+    },
+    {
+      "key": "smoke|2025_09_23_15_54_07_11_19_158.jpg",
+      "label": "smoke",
+      "filename": "2025_09_23_15_54_07_11_19_158.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_09_23_15_54_07_11_19_158.jpg"
+    },
+    {
+      "key": "smoke|2023-10-26-13-09-51-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-26-13-09-51-011_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-26-13-09-51-011_28_216.jpg"
+    },
+    {
+      "key": "smoke|1226_1220.jpg",
+      "label": "smoke",
+      "filename": "1226_1220.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_1220.jpg"
+    },
+    {
+      "key": "smoke|2023-10-24-12-56-21_16_110.jpg",
+      "label": "smoke",
+      "filename": "2023-10-24-12-56-21_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-24-12-56-21_16_110.jpg"
+    },
+    {
+      "key": "non_smoke|2023-11-01-08-48-04-011_40_251.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-01-08-48-04-011_40_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2023-11-01-08-48-04-011_40_251.jpg"
+    },
+    {
+      "key": "smoke|2023-12-11-07-10-46_01-31_249.jpg",
+      "label": "smoke",
+      "filename": "2023-12-11-07-10-46_01-31_249.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-11-07-10-46_01-31_249.jpg"
+    },
+    {
+      "key": "smoke|NVR-111_ch1_20260429052049_20260429060632_000614.9s.jpg",
+      "label": "smoke",
+      "filename": "NVR-111_ch1_20260429052049_20260429060632_000614.9s.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/NVR-111_ch1_20260429052049_20260429060632_000614.9s.jpg"
+    },
+    {
+      "key": "smoke|2026_10_01_10_52_02_089.jpg",
+      "label": "smoke",
+      "filename": "2026_10_01_10_52_02_089.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2026_10_01_10_52_02_089.jpg"
+    },
+    {
+      "key": "smoke|2023-10-10-10-23-46-011_28_216-1.jpg",
+      "label": "smoke",
+      "filename": "2023-10-10-10-23-46-011_28_216-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-10-10-23-46-011_28_216-1.jpg"
+    }
+  ],
+  "validation_samples": [
+    {
+      "key": "smoke|2025_01_19_10_08_29_07_40_206.jpg",
+      "label": "smoke",
+      "filename": "2025_01_19_10_08_29_07_40_206.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_01_19_10_08_29_07_40_206.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2212.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2212.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2212.jpg"
+    },
+    {
+      "key": "non_smoke|2025_03_23_15_57_27_07_40_1.jpg",
+      "label": "non_smoke",
+      "filename": "2025_03_23_15_57_27_07_40_1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_03_23_15_57_27_07_40_1.jpg"
+    },
+    {
+      "key": "smoke|1226_2979-1.jpg",
+      "label": "smoke",
+      "filename": "1226_2979-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_2979-1.jpg"
+    },
+    {
+      "key": "smoke|2023-12-02-06-17-36-01_18-213-1.jpg",
+      "label": "smoke",
+      "filename": "2023-12-02-06-17-36-01_18-213-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-02-06-17-36-01_18-213-1.jpg"
+    },
+    {
+      "key": "smoke|NVR-114A_ch41_20260121171058_20260121171325_000120.0s.jpg",
+      "label": "smoke",
+      "filename": "NVR-114A_ch41_20260121171058_20260121171325_000120.0s.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/NVR-114A_ch41_20260121171058_20260121171325_000120.0s.jpg"
+    },
+    {
+      "key": "smoke|2024_09_01_10_15_55_16_110.jpg",
+      "label": "smoke",
+      "filename": "2024_09_01_10_15_55_16_110.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_09_01_10_15_55_16_110.jpg"
+    },
+    {
+      "key": "smoke|2023-12-02-15-50-31-01_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-12-02-15-50-31-01_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-02-15-50-31-01_28_216.jpg"
+    },
+    {
+      "key": "non_smoke|2023-10-24-07-43-36-011_19_24.jpg",
+      "label": "non_smoke",
+      "filename": "2023-10-24-07-43-36-011_19_24.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2023-10-24-07-43-36-011_19_24.jpg"
+    },
+    {
+      "key": "smoke|2023-10-31-11-16-34-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-31-11-16-34-011_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-31-11-16-34-011_28_216.jpg"
+    },
+    {
+      "key": "smoke|2023-08-28-10-58-37-011_19_158.jpg",
+      "label": "smoke",
+      "filename": "2023-08-28-10-58-37-011_19_158.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-08-28-10-58-37-011_19_158.jpg"
+    },
+    {
+      "key": "smoke|1226_1079.jpg",
+      "label": "smoke",
+      "filename": "1226_1079.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_1079.jpg"
+    },
+    {
+      "key": "smoke|2023-10-04-09-30-08-011_31_254.jpg",
+      "label": "smoke",
+      "filename": "2023-10-04-09-30-08-011_31_254.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-04-09-30-08-011_31_254.jpg"
+    },
+    {
+      "key": "smoke|2024-08-07-06-12-38_31_251.jpg",
+      "label": "smoke",
+      "filename": "2024-08-07-06-12-38_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024-08-07-06-12-38_31_251.jpg"
+    },
+    {
+      "key": "smoke|1120706_3_2278.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2278.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_3_2278.jpg"
+    },
+    {
+      "key": "non_smoke|2025_10_29_16_46_45_12_31_250.jpg",
+      "label": "non_smoke",
+      "filename": "2025_10_29_16_46_45_12_31_250.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_10_29_16_46_45_12_31_250.jpg"
+    },
+    {
+      "key": "smoke|2026_09_01_12_51_06_089-1.jpg",
+      "label": "smoke",
+      "filename": "2026_09_01_12_51_06_089-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2026_09_01_12_51_06_089-1.jpg"
+    },
+    {
+      "key": "non_smoke|2024-08-02-06-51-38_19_5.jpg",
+      "label": "non_smoke",
+      "filename": "2024-08-02-06-51-38_19_5.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2024-08-02-06-51-38_19_5.jpg"
+    },
+    {
+      "key": "smoke|2023-11-19-09-28-10-01_28_216-1.jpg",
+      "label": "smoke",
+      "filename": "2023-11-19-09-28-10-01_28_216-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-19-09-28-10-01_28_216-1.jpg"
+    },
+    {
+      "key": "smoke|2025_01_15_13_54_37_07_19_159.jpg",
+      "label": "smoke",
+      "filename": "2025_01_15_13_54_37_07_19_159.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_01_15_13_54_37_07_19_159.jpg"
+    },
+    {
+      "key": "smoke|NVR-111_ch1_20260630145846_20260630150557_000130.5s.jpg",
+      "label": "smoke",
+      "filename": "NVR-111_ch1_20260630145846_20260630150557_000130.5s.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/NVR-111_ch1_20260630145846_20260630150557_000130.5s.jpg"
+    },
+    {
+      "key": "smoke|2023-11-06-11-22-58-01_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-11-06-11-22-58-01_31_251.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-06-11-22-58-01_31_251.jpg"
+    },
+    {
+      "key": "smoke|2023-11-16-08-27-00-01_19_158.jpg",
+      "label": "smoke",
+      "filename": "2023-11-16-08-27-00-01_19_158.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-11-16-08-27-00-01_19_158.jpg"
+    },
+    {
+      "key": "smoke|NVR-114A_ch41_20260831085512_20260831090121_000151.5s.jpg",
+      "label": "smoke",
+      "filename": "NVR-114A_ch41_20260831085512_20260831090121_000151.5s.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/NVR-114A_ch41_20260831085512_20260831090121_000151.5s.jpg"
+    },
+    {
+      "key": "smoke|2023-10-18-15-19-31-011_31_250.jpg",
+      "label": "smoke",
+      "filename": "2023-10-18-15-19-31-011_31_250.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-10-18-15-19-31-011_31_250.jpg"
+    },
+    {
+      "key": "smoke|2025_01_04_07_27_29_07_31_249.jpg",
+      "label": "smoke",
+      "filename": "2025_01_04_07_27_29_07_31_249.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2025_01_04_07_27_29_07_31_249.jpg"
+    },
+    {
+      "key": "smoke|1226_3840.jpg",
+      "label": "smoke",
+      "filename": "1226_3840.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1226_3840.jpg"
+    },
+    {
+      "key": "smoke|1120706_4_0126.jpg",
+      "label": "smoke",
+      "filename": "1120706_4_0126.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120706_4_0126.jpg"
+    },
+    {
+      "key": "non_smoke|2025_05_11_15_13_30_07_40_1.jpg",
+      "label": "non_smoke",
+      "filename": "2025_05_11_15_13_30_07_40_1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/non_smoke/2025_05_11_15_13_30_07_40_1.jpg"
+    },
+    {
+      "key": "smoke|112011017_77_3962.jpg",
+      "label": "smoke",
+      "filename": "112011017_77_3962.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/112011017_77_3962.jpg"
+    },
+    {
+      "key": "smoke|2023-12-25-13-12-51-01_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-12-25-13-12-51-01_28_216.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2023-12-25-13-12-51-01_28_216.jpg"
+    },
+    {
+      "key": "smoke|1120505_4_0130.jpg",
+      "label": "smoke",
+      "filename": "1120505_4_0130.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/1120505_4_0130.jpg"
+    },
+    {
+      "key": "smoke|2024_08_30_06_42_26_28_216-1.jpg",
+      "label": "smoke",
+      "filename": "2024_08_30_06_42_26_28_216-1.jpg",
+      "path": "/app/hard_data/hard rounds/round_02/smoke/2024_08_30_06_42_26_28_216-1.jpg"
+    }
+  ]
+}

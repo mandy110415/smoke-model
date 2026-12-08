@@ -1,0 +1,424 @@
+{
+  "round": 2,
+  "previous_round": 1,
+  "completed_at": "2026-12-08T09:47:23+00:00",
+  "starting_model": "/app/legacy_output/best_model",
+  "hard_only_best_model": "/app/continuous_output/round_02/hard_only/best_model",
+  "final_mixed_best_model": "/app/continuous_output/round_02/mixed/best_model",
+  "new_hard_counts": {
+    "non_smoke": 26,
+    "smoke": 140,
+    "total": 166
+  },
+  "new_hard_train_counts": {
+    "non_smoke": 21,
+    "smoke": 112,
+    "total": 133
+  },
+  "new_hard_val_counts": {
+    "non_smoke": 5,
+    "smoke": 28,
+    "total": 33
+  },
+  "cumulative_hard_train_counts": {
+    "non_smoke": 52,
+    "smoke": 145,
+    "total": 197
+  },
+  "cumulative_hard_val_counts": {
+    "non_smoke": 11,
+    "smoke": 34,
+    "total": 45
+  },
+  "cumulative_hard_counts": {
+    "non_smoke": 63,
+    "smoke": 179,
+    "total": 242
+  },
+  "hard_only_summary": {
+    "stage": "ROUND 02 / STAGE A / HARD ONLY",
+    "start_model": "/app/legacy_output/best_model",
+    "best_model": "/app/continuous_output/round_02/hard_only/best_model",
+    "best_epoch": 2,
+    "best_val_loss": 0.5349947909514109,
+    "train_counts": {
+      "non_smoke": 21,
+      "smoke": 112,
+      "total": 133
+    },
+    "val_counts": {
+      "non_smoke": 5,
+      "smoke": 28,
+      "total": 33
+    },
+    "learning_rate": 3e-06,
+    "max_epochs": 8,
+    "patience": 3,
+    "batch_size": 16,
+    "weight_decay": 0.0001,
+    "trainable_parameters": 14177280
+  },
+  "mixed_summary": {
+    "stage": "ROUND 02 / STAGE B / MIXED CONSOLIDATION",
+    "start_model": "/app/continuous_output/round_02/hard_only/best_model",
+    "best_model": "/app/continuous_output/round_02/mixed/best_model",
+    "best_epoch": 8,
+    "best_val_loss": 0.4815230574391105,
+    "train_counts": {
+      "non_smoke": 567,
+      "smoke": 705,
+      "total": 1272
+    },
+    "val_counts": {
+      "non_smoke": 121,
+      "smoke": 154,
+      "total": 275
+    },
+    "learning_rate": 5e-06,
+    "max_epochs": 15,
+    "patience": 4,
+    "batch_size": 16,
+    "weight_decay": 0.0001,
+    "trainable_parameters": 14177280
+  },
+  "comparison": {
+    "starting_model_new_hard_full": {
+      "accuracy": 0.8493975903614458,
+      "correct": 141,
+      "total": 166,
+      "non_smoke_count": 26,
+      "smoke_count": 140,
+      "non_smoke_to_smoke_rate": 0.7307692307692307,
+      "smoke_to_non_smoke_rate": 0.04285714285714286,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            7,
+            19
+          ],
+          [
+            6,
+            134
+          ]
+        ]
+      },
+      "loss": 0.5546929717782032
+    },
+    "starting_model_current_hard_val": {
+      "accuracy": 0.8787878787878788,
+      "correct": 29,
+      "total": 33,
+      "non_smoke_count": 5,
+      "smoke_count": 28,
+      "non_smoke_to_smoke_rate": 0.8,
+      "smoke_to_non_smoke_rate": 0.0,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            28
+          ]
+        ]
+      },
+      "loss": 0.5357455683476997
+    },
+    "starting_model_old_val": {
+      "accuracy": 0.9869565217391304,
+      "correct": 227,
+      "total": 230,
+      "non_smoke_count": 110,
+      "smoke_count": 120,
+      "non_smoke_to_smoke_rate": 0.0,
+      "smoke_to_non_smoke_rate": 0.025,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            110,
+            0
+          ],
+          [
+            3,
+            117
+          ]
+        ]
+      },
+      "loss": 0.46689579383186675
+    },
+    "starting_model_fixed_test": {
+      "accuracy": 0.9826086956521739,
+      "correct": 226,
+      "total": 230,
+      "non_smoke_count": 110,
+      "smoke_count": 120,
+      "non_smoke_to_smoke_rate": 0.01818181818181818,
+      "smoke_to_non_smoke_rate": 0.016666666666666666,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            108,
+            2
+          ],
+          [
+            2,
+            118
+          ]
+        ]
+      },
+      "loss": 0.46840600708256597
+    },
+    "hard_only_hard_train": {
+      "accuracy": 0.849624060150376,
+      "correct": 113,
+      "total": 133,
+      "non_smoke_count": 21,
+      "smoke_count": 112,
+      "non_smoke_to_smoke_rate": 0.6666666666666666,
+      "smoke_to_non_smoke_rate": 0.05357142857142857,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            7,
+            14
+          ],
+          [
+            6,
+            106
+          ]
+        ]
+      },
+      "loss": 0.5551236957535708
+    },
+    "hard_only_hard_val": {
+      "accuracy": 0.8787878787878788,
+      "correct": 29,
+      "total": 33,
+      "non_smoke_count": 5,
+      "smoke_count": 28,
+      "non_smoke_to_smoke_rate": 0.8,
+      "smoke_to_non_smoke_rate": 0.0,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            28
+          ]
+        ]
+      },
+      "loss": 0.5349947909514109
+    },
+    "hard_only_old_val": {
+      "accuracy": 0.9826086956521739,
+      "correct": 226,
+      "total": 230,
+      "non_smoke_count": 110,
+      "smoke_count": 120,
+      "non_smoke_to_smoke_rate": 0.00909090909090909,
+      "smoke_to_non_smoke_rate": 0.025,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            109,
+            1
+          ],
+          [
+            3,
+            117
+          ]
+        ]
+      },
+      "loss": 0.4668682202048924
+    },
+    "hard_only_fixed_test": {
+      "accuracy": 0.9826086956521739,
+      "correct": 226,
+      "total": 230,
+      "non_smoke_count": 110,
+      "smoke_count": 120,
+      "non_smoke_to_smoke_rate": 0.01818181818181818,
+      "smoke_to_non_smoke_rate": 0.016666666666666666,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            108,
+            2
+          ],
+          [
+            2,
+            118
+          ]
+        ]
+      },
+      "loss": 0.46848916411399844
+    },
+    "mixed_current_hard_val": {
+      "accuracy": 0.8787878787878788,
+      "correct": 29,
+      "total": 33,
+      "non_smoke_count": 5,
+      "smoke_count": 28,
+      "non_smoke_to_smoke_rate": 0.8,
+      "smoke_to_non_smoke_rate": 0.0,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            1,
+            4
+          ],
+          [
+            0,
+            28
+          ]
+        ]
+      },
+      "loss": 0.5362945370601885
+    },
+    "mixed_cumulative_hard_val": {
+      "accuracy": 0.8,
+      "correct": 36,
+      "total": 45,
+      "non_smoke_count": 11,
+      "smoke_count": 34,
+      "non_smoke_to_smoke_rate": 0.8181818181818182,
+      "smoke_to_non_smoke_rate": 0.0,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            2,
+            9
+          ],
+          [
+            0,
+            34
+          ]
+        ]
+      },
+      "loss": 0.5760281138949924
+    },
+    "mixed_old_val": {
+      "accuracy": 0.9869565217391304,
+      "correct": 227,
+      "total": 230,
+      "non_smoke_count": 110,
+      "smoke_count": 120,
+      "non_smoke_to_smoke_rate": 0.00909090909090909,
+      "smoke_to_non_smoke_rate": 0.016666666666666666,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            109,
+            1
+          ],
+          [
+            2,
+            118
+          ]
+        ]
+      },
+      "loss": 0.46303295130315036
+    },
+    "mixed_cumulative_hard_all": {
+      "accuracy": 0.871900826446281,
+      "correct": 211,
+      "total": 242,
+      "non_smoke_count": 63,
+      "smoke_count": 179,
+      "non_smoke_to_smoke_rate": 0.4603174603174603,
+      "smoke_to_non_smoke_rate": 0.0111731843575419,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            34,
+            29
+          ],
+          [
+            2,
+            177
+          ]
+        ]
+      },
+      "loss": 0.5352065127250577
+    },
+    "mixed_fixed_test": {
+      "accuracy": 0.9826086956521739,
+      "correct": 226,
+      "total": 230,
+      "non_smoke_count": 110,
+      "smoke_count": 120,
+      "non_smoke_to_smoke_rate": 0.01818181818181818,
+      "smoke_to_non_smoke_rate": 0.016666666666666666,
+      "confusion_matrix": {
+        "labels": [
+          "non_smoke",
+          "smoke"
+        ],
+        "matrix": [
+          [
+            108,
+            2
+          ],
+          [
+            2,
+            118
+          ]
+        ]
+      },
+      "loss": 0.4659836629162664
+    }
+  }
+}

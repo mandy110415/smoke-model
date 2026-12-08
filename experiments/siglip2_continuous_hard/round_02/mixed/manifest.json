@@ -1,0 +1,44 @@
+{
+  "purpose": "hard-only adapted weight + old train + cumulative hard_train",
+  "starting_model": "/app/continuous_output/round_02/hard_only/best_model",
+  "old_train_counts": {
+    "non_smoke": 515,
+    "smoke": 560,
+    "total": 1075
+  },
+  "old_val_counts": {
+    "non_smoke": 110,
+    "smoke": 120,
+    "total": 230
+  },
+  "cumulative_hard_train_counts": {
+    "non_smoke": 52,
+    "smoke": 145,
+    "total": 197
+  },
+  "cumulative_hard_val_counts": {
+    "non_smoke": 11,
+    "smoke": 34,
+    "total": 45
+  },
+  "final_train_counts": {
+    "non_smoke": 567,
+    "smoke": 705,
+    "total": 1272
+  },
+  "final_validation_counts": {
+    "non_smoke": 121,
+    "smoke": 154,
+    "total": 275
+  },
+  "new_hard_train_counts_this_round": {
+    "non_smoke": 21,
+    "smoke": 112,
+    "total": 133
+  },
+  "new_hard_val_counts_this_round": {
+    "non_smoke": 5,
+    "smoke": 28,
+    "total": 33
+  }
+}

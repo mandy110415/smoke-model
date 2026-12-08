@@ -1,0 +1,23 @@
+{
+  "stage": "ROUND 02 / STAGE A / HARD ONLY",
+  "start_model": "/app/legacy_output/best_model",
+  "best_model": "/app/continuous_output/round_02/hard_only/best_model",
+  "best_epoch": 2,
+  "best_val_loss": 0.5349947909514109,
+  "train_counts": {
+    "non_smoke": 21,
+    "smoke": 112,
+    "total": 133
+  },
+  "val_counts": {
+    "non_smoke": 5,
+    "smoke": 28,
+    "total": 33
+  },
+  "learning_rate": 3e-06,
+  "max_epochs": 8,
+  "patience": 3,
+  "batch_size": 16,
+  "weight_decay": 0.0001,
+  "trainable_parameters": 14177280
+}

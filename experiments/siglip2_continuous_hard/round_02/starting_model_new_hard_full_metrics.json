@@ -1,0 +1,26 @@
+{
+  "accuracy": 0.8493975903614458,
+  "correct": 141,
+  "total": 166,
+  "non_smoke_count": 26,
+  "smoke_count": 140,
+  "non_smoke_to_smoke_rate": 0.7307692307692307,
+  "smoke_to_non_smoke_rate": 0.04285714285714286,
+  "confusion_matrix": {
+    "labels": [
+      "non_smoke",
+      "smoke"
+    ],
+    "matrix": [
+      [
+        7,
+        19
+      ],
+      [
+        6,
+        134
+      ]
+    ]
+  },
+  "loss": 0.5546929717782032
+}

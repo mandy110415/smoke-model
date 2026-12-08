@@ -1,0 +1,41 @@
+services:
+  siglip2-continuous-hard:
+    build:
+      context: .
+      dockerfile: Dockerfile.train
+    gpus: all
+
+    environment:
+      SEED: "42"
+      BATCH_SIZE: "16"
+      HARD_TRAIN_RATIO: "0.8"
+
+      HARD_ONLY_LR: "3e-6"
+      HARD_ONLY_MAX_EPOCHS: "8"
+      HARD_ONLY_PATIENCE: "3"
+
+      MIXED_LR: "5e-6"
+      MIXED_MAX_EPOCHS: "15"
+      MIXED_PATIENCE: "4"
+
+    volumes:
+      # Latest model from the previous experiment. Used only when no continuous round exists yet.
+      - ../siglip2_old_plus_hard_finetuned:/app/legacy_output:ro
+
+      # Original fixed dataset
+      - ../CLIP_2class_dataset/train:/app/old_train:ro
+      - ../CLIP_2class_dataset/val:/app/old_val:ro
+      - ../CLIP_2class_dataset/test:/app/old_test:ro
+
+      # Hard data root. Includes baseline folders and 'hard rounds/round_XX'.
+      - ../different_random_1200:/app/hard_data:ro
+
+      # All continuous rounds + state/history
+      - ../siglip2_continuous_hard:/app/continuous_output
+
+      - hf_cache:/root/.cache/huggingface
+
+    command: ["python", "/app/continuous_hard_pipeline.py"]
+
+volumes:
+  hf_cache:

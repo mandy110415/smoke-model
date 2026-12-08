@@ -1,0 +1,197 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.559551174255242,
+    "train_acc": 0.8421052631578947,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          106
+        ]
+      ]
+    },
+    "val_loss": 0.5368083896058978,
+    "val_acc": 0.8787878787878788,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.5566869447553965,
+    "train_acc": 0.8421052631578947,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          106
+        ]
+      ]
+    },
+    "val_loss": 0.5349947909514109,
+    "val_acc": 0.8787878787878788,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.5544893132116562,
+    "train_acc": 0.849624060150376,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          106
+        ]
+      ]
+    },
+    "val_loss": 0.5363034199584614,
+    "val_acc": 0.8787878787878788,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.5502668601229674,
+    "train_acc": 0.8571428571428571,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          7,
+          14
+        ],
+        [
+          5,
+          107
+        ]
+      ]
+    },
+    "val_loss": 0.5375419394536451,
+    "val_acc": 0.8787878787878788,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.5480991198604268,
+    "train_acc": 0.8571428571428571,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          7,
+          14
+        ],
+        [
+          5,
+          107
+        ]
+      ]
+    },
+    "val_loss": 0.5383627956563776,
+    "val_acc": 0.8787878787878788,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          28
+        ]
+      ]
+    }
+  }
+]

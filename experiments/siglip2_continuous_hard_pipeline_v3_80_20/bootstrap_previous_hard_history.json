@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "description": "Hard samples already used to create D:\\workspace\\siglip2_old_plus_hard_finetuned\\best_model",
+  "base_round": 1,
+  "counts": {
+    "non_smoke": 37,
+    "smoke": 39,
+    "total": 76
+  },
+  "records": [
+    {
+      "key": "smoke|2023-12-23-08-54-59-01_18-213-2.jpg",
+      "label": "smoke",
+      "filename": "2023-12-23-08-54-59-01_18-213-2.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-11-23-06-25-29-01_18-213.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-23-06-25-29-01_18-213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1120906_77_3061.jpg",
+      "label": "non_smoke",
+      "filename": "1120906_77_3061.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024-07-04-05-02-01_07_31_253.jpg",
+      "label": "non_smoke",
+      "filename": "2024-07-04-05-02-01_07_31_253.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_3_1506.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1506.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_09_13_07_55_51_10_43_239.jpg",
+      "label": "non_smoke",
+      "filename": "2025_09_13_07_55_51_10_43_239.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_05_02_07_22_34_07_19_24.jpg",
+      "label": "non_smoke",
+      "filename": "2025_05_02_07_22_34_07_19_24.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1120706_3_2417.jpg",
+      "label": "non_smoke",
+      "filename": "1120706_3_2417.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-12-01-09-45-18-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-01-09-45-18-01_18-213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024_10_10_14_43_07_31_253.jpg",
+      "label": "non_smoke",
+      "filename": "2024_10_10_14_43_07_31_253.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1120906_2_0370.jpg",
+      "label": "non_smoke",
+      "filename": "1120906_2_0370.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_03_31_12_41_00_07_17_164.jpg",
+      "label": "non_smoke",
+      "filename": "2025_03_31_12_41_00_07_17_164.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-11-26-08-32-50-01_18-213.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-26-08-32-50-01_18-213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|112011017_3_5961.jpg",
+      "label": "smoke",
+      "filename": "112011017_3_5961.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-10-31-12-16-43-011_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-10-31-12-16-43-011_28_216.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-11-12-05-52-38-01_18-213.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-12-05-52-38-01_18-213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-11-08-11-30-33-01_18-213.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-08-11-30-33-01_18-213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2026_10_01_12_23_30_088.jpg",
+      "label": "smoke",
+      "filename": "2026_10_01_12_23_30_088.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-10-07-06-42-46-011_31_249.jpg",
+      "label": "smoke",
+      "filename": "2023-10-07-06-42-46-011_31_249.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-11-03-10-02-36-011_19_24.jpg",
+      "label": "non_smoke",
+      "filename": "2023-11-03-10-02-36-011_19_24.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120706_3_2518.jpg",
+      "label": "smoke",
+      "filename": "1120706_3_2518.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-09-18-06-34-05-011_19_158.jpg",
+      "label": "non_smoke",
+      "filename": "2023-09-18-06-34-05-011_19_158.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1226_8185.jpg",
+      "label": "smoke",
+      "filename": "1226_8185.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-10-17-11-42-09-011_28_216.jpg",
+      "label": "non_smoke",
+      "filename": "2023-10-17-11-42-09-011_28_216.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|NVR-114A_ch43_20260121171101_20260121171342_0032-3.jpg",
+      "label": "smoke",
+      "filename": "NVR-114A_ch43_20260121171101_20260121171342_0032-3.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-12-08-06-30-18-01_28_216.jpg",
+      "label": "smoke",
+      "filename": "2023-12-08-06-30-18-01_28_216.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2024-01-04-10-29-36-01_18-213-1.jpg",
+      "label": "smoke",
+      "filename": "2024-01-04-10-29-36-01_18-213-1.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_09_23_13_44_15_11_31_253.jpg",
+      "label": "non_smoke",
+      "filename": "2025_09_23_13_44_15_11_31_253.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-10-22-17-08-22-011_31_251-1.jpg",
+      "label": "smoke",
+      "filename": "2023-10-22-17-08-22-011_31_251-1.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-10-22-17-08-22-011_31_251.jpg",
+      "label": "smoke",
+      "filename": "2023-10-22-17-08-22-011_31_251.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_06_13_14_17_24_07_43_238.jpg",
+      "label": "non_smoke",
+      "filename": "2025_06_13_14_17_24_07_43_238.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1226_7336.jpg",
+      "label": "smoke",
+      "filename": "1226_7336.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_3_1541-1.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1541-1.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1226_7494.jpg",
+      "label": "smoke",
+      "filename": "1226_7494.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|NVR-114A_ch43_20260121171101_20260121171342_0032-1.jpg",
+      "label": "smoke",
+      "filename": "NVR-114A_ch43_20260121171101_20260121171342_0032-1.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1226_5629.jpg",
+      "label": "non_smoke",
+      "filename": "1226_5629.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-12-23-08-54-59-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2023-12-23-08-54-59-01_18-213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024_09_02_09_44_14_31_253.jpg",
+      "label": "non_smoke",
+      "filename": "2024_09_02_09_44_14_31_253.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2024_11_23_16_25_47_16_110.jpg",
+      "label": "smoke",
+      "filename": "2024_11_23_16_25_47_16_110.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_03_23_15_01_47_07_16_242.jpg",
+      "label": "non_smoke",
+      "filename": "2025_03_23_15_01_47_07_16_242.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_77_3424.jpg",
+      "label": "smoke",
+      "filename": "1120906_77_3424.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024_10_08_10_38_55_31_253.jpg",
+      "label": "non_smoke",
+      "filename": "2024_10_08_10_38_55_31_253.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|NVR-114A_ch43_20260121171101_20260121171342_0032-2.jpg",
+      "label": "smoke",
+      "filename": "NVR-114A_ch43_20260121171101_20260121171342_0032-2.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_3_1598.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1598.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2024-01-04-10-29-36-01_18-213-2.jpg",
+      "label": "smoke",
+      "filename": "2024-01-04-10-29-36-01_18-213-2.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024-08-07-08-33-20_31_250.jpg",
+      "label": "non_smoke",
+      "filename": "2024-08-07-08-33-20_31_250.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1120505_77_0213.jpg",
+      "label": "non_smoke",
+      "filename": "1120505_77_0213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2024-01-04-10-29-36-01_18-213.jpg",
+      "label": "smoke",
+      "filename": "2024-01-04-10-29-36-01_18-213.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|112011017_4_7369.jpg",
+      "label": "non_smoke",
+      "filename": "112011017_4_7369.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_3_1101.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1101.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_3_1338.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1338.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024_12_06_06_58_21_19_158.jpg",
+      "label": "non_smoke",
+      "filename": "2024_12_06_06_58_21_19_158.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2025_01_04_11_02_03_07_28_216.jpg",
+      "label": "smoke",
+      "filename": "2025_01_04_11_02_03_07_28_216.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2024-07-05-05-35-47_07_19_24.jpg",
+      "label": "smoke",
+      "filename": "2024-07-05-05-35-47_07_19_24.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_09_02_10_47_32_10_43_238.jpg",
+      "label": "non_smoke",
+      "filename": "2025_09_02_10_47_32_10_43_238.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2025_01_02_12_51_22_07_28_216-2.jpg",
+      "label": "smoke",
+      "filename": "2025_01_02_12_51_22_07_28_216-2.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2025_01_04_11_02_03_07_28_216-1.jpg",
+      "label": "smoke",
+      "filename": "2025_01_04_11_02_03_07_28_216-1.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_3_1081.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1081.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-10-30-12-14-06_16_110.jpg",
+      "label": "non_smoke",
+      "filename": "2023-10-30-12-14-06_16_110.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|NVR-114A_ch43_20260121171101_20260121171342_0032.jpg",
+      "label": "smoke",
+      "filename": "NVR-114A_ch43_20260121171101_20260121171342_0032.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1120906_4_2548.jpg",
+      "label": "non_smoke",
+      "filename": "1120906_4_2548.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024-07-08-10-32-37_07_31_249.jpg",
+      "label": "non_smoke",
+      "filename": "2024-07-08-10-32-37_07_31_249.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1120906_169_0774.jpg",
+      "label": "non_smoke",
+      "filename": "1120906_169_0774.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2025_09_03_16_18_01_10_43_173.jpg",
+      "label": "non_smoke",
+      "filename": "2025_09_03_16_18_01_10_43_173.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-12-23-08-54-59-01_18-213-1.jpg",
+      "label": "smoke",
+      "filename": "2023-12-23-08-54-59-01_18-213-1.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024-07-05-05-24-19_07_19_158.jpg",
+      "label": "non_smoke",
+      "filename": "2024-07-05-05-24-19_07_19_158.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-09-12-17-50-23-011_19_158.jpg",
+      "label": "non_smoke",
+      "filename": "2023-09-12-17-50-23-011_19_158.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2023-10-22-11-43-32-011_19_39.jpg",
+      "label": "non_smoke",
+      "filename": "2023-10-22-11-43-32-011_19_39.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|1120906_3_1541.jpg",
+      "label": "smoke",
+      "filename": "1120906_3_1541.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|NVR-114A_ch41_20260121171058_20260121171325_000056.0s.jpg",
+      "label": "smoke",
+      "filename": "NVR-114A_ch41_20260121171058_20260121171325_000056.0s.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024_10_10_11_13_07_31_253.jpg",
+      "label": "non_smoke",
+      "filename": "2024_10_10_11_13_07_31_253.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|1120906_3_1420.jpg",
+      "label": "non_smoke",
+      "filename": "1120906_3_1420.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "non_smoke|2024-08-02-07-48-09_17_166.jpg",
+      "label": "non_smoke",
+      "filename": "2024-08-02-07-48-09_17_166.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2025_01_02_12_51_22_07_28_216.jpg",
+      "label": "smoke",
+      "filename": "2025_01_02_12_51_22_07_28_216.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2023-12-06-07-26-07_01-31_249.jpg",
+      "label": "smoke",
+      "filename": "2023-12-06-07-26-07_01-31_249.jpg",
+      "first_round": 1
+    },
+    {
+      "key": "smoke|2025_01_02_12_51_22_07_28_216-1.jpg",
+      "label": "smoke",
+      "filename": "2025_01_02_12_51_22_07_28_216-1.jpg",
+      "first_round": 1
+    }
+  ]
+}
