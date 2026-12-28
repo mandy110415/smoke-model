@@ -1,0 +1,42 @@
+{
+  "old_train": {
+    "non_smoke": 515,
+    "smoke": 560,
+    "total": 1075
+  },
+  "old_val": {
+    "non_smoke": 110,
+    "smoke": 120,
+    "total": 230
+  },
+  "fixed_test": {
+    "non_smoke": 110,
+    "smoke": 120,
+    "total": 230
+  },
+  "hard_train": {
+    "non_smoke": 0,
+    "smoke": 19306,
+    "total": 19306
+  },
+  "hard_val": {
+    "non_smoke": 0,
+    "smoke": 4826,
+    "total": 4826
+  },
+  "hard_total": {
+    "non_smoke": 0,
+    "smoke": 24132,
+    "total": 24132
+  },
+  "mixed_train": {
+    "non_smoke": 515,
+    "smoke": 19866,
+    "total": 20381
+  },
+  "mixed_val": {
+    "non_smoke": 110,
+    "smoke": 4946,
+    "total": 5056
+  }
+}

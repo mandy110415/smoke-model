@@ -1,0 +1,7 @@
+review/
+review_preparing/
+hard_dataset/
+hard_dataset_preparing/
+output/
+__pycache__/
+*.zip

@@ -1,0 +1,38 @@
+services:
+  siglip2-round02-parallel:
+    build:
+      context: .
+      dockerfile: Dockerfile.train
+    gpus: all
+    environment:
+      SEED: "42"
+      BATCH_SIZE: "16"
+      LEARNING_RATE: "5e-6"
+      EPOCHS: "3"
+      STEPS_PER_EPOCH: "0"
+      RUN_NAME: "round_02_parallel"
+    volumes:
+      - type: bind
+        source: D:/workspace/siglip2_2class_finetuned/best_model
+        target: /app/start_model
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: D:/workspace/CLIP_2class_dataset
+        target: /app/old_data
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./hard_dataset
+        target: /app/hard_dataset
+        read_only: true
+        bind:
+          create_host_path: false
+      - ./output:/app/output
+      - hf_cache:/root/.cache/huggingface
+    command: ["python", "/app/train_round02.py"]
+
+volumes:
+  hf_cache:

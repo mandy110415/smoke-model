@@ -1,0 +1,28 @@
+{
+  "stage": "A Old-only",
+  "start_model": "/app/start_model",
+  "best_model": "/app/output/round_02_parallel/old_only/best_model",
+  "best_epoch": 3,
+  "best_val_loss": 0.45535865995016966,
+  "selection_metric": "old_val_balanced_loss",
+  "balanced_batch_sampling": true,
+  "class_loss_weights": null,
+  "train_counts": {
+    "non_smoke": 515,
+    "smoke": 560,
+    "total": 1075
+  },
+  "val_counts": {
+    "non_smoke": 110,
+    "smoke": 120,
+    "total": 230
+  },
+  "learning_rate": 5e-06,
+  "max_epochs": 3,
+  "steps_per_epoch": 2484,
+  "total_optimizer_steps": 7452,
+  "best_optimizer_steps": 7452,
+  "batch_size": 16,
+  "weight_decay": 0.0001,
+  "trainable_parameters": 14177280
+}

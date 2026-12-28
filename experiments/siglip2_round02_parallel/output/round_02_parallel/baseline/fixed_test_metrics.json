@@ -1,0 +1,32 @@
+{
+  "metric_scope": "binary",
+  "accuracy": 0.9869565217391304,
+  "balanced_accuracy": 0.9867424242424243,
+  "smoke_precision": 0.9834710743801653,
+  "smoke_recall": 0.9916666666666667,
+  "smoke_f1": 0.9875518672199171,
+  "correct": 227,
+  "total": 230,
+  "non_smoke_count": 110,
+  "smoke_count": 120,
+  "non_smoke_to_smoke_rate": 0.01818181818181818,
+  "smoke_to_non_smoke_rate": 0.008333333333333333,
+  "confusion_matrix": {
+    "labels": [
+      "non_smoke",
+      "smoke"
+    ],
+    "matrix": [
+      [
+        108,
+        2
+      ],
+      [
+        1,
+        119
+      ]
+    ]
+  },
+  "loss": 0.5838796340900919,
+  "balanced_loss": 0.5827510621060025
+}

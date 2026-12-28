@@ -1,0 +1,34 @@
+{
+  "design": "parallel_old_only_vs_mixed",
+  "start_model": "/app/start_model",
+  "class_map": {
+    "non_smoke": 0,
+    "smoke": 1
+  },
+  "text_prompts": {
+    "non_smoke": [
+      "a photo without smoke",
+      "a normal scene with no smoke",
+      "a photo of clouds, steam, fog, sky, or background without actual smoke",
+      "a photo with no visible smoke plume",
+      "a non-smoke scene"
+    ],
+    "smoke": [
+      "a photo of smoke",
+      "a photo of a smoke plume",
+      "a photo of industrial smoke from an emission source",
+      "a photo of white, gray, or black smoke",
+      "a scene containing visible smoke"
+    ]
+  },
+  "seed": 42,
+  "batch_size": 16,
+  "weight_decay": 0.0001,
+  "learning_rate": 5e-06,
+  "epochs": 3,
+  "steps_per_epoch": 2484,
+  "total_optimizer_steps_per_group": 7452,
+  "sampler": "equal class counts per batch; randomized cyclic sampling within each class",
+  "selection": "same old_val balanced loss; no early stopping; fixed-budget final-step metrics also reported",
+  "note": "Hard Val is held out of both training and checkpoint selection, smoke-only. Fixed test is report-only. Both are historical/within-candidate evaluations, not verified independent camera/event tests."
+}

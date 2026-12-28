@@ -1,0 +1,134 @@
+[
+  {
+    "epoch": 1,
+    "optimizer_steps": 2484,
+    "val_balanced_loss": 0.4627733936364,
+    "val_balanced_accuracy": 0.9833333333333334,
+    "val_smoke_recall": 0.9666666666666667,
+    "selection_loss": 0.4627733936364,
+    "train_loss": 0.45861881484252054,
+    "train_acc": 0.9999245169082126,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          19872,
+          0
+        ],
+        [
+          3,
+          19869
+        ]
+      ]
+    },
+    "val_loss": 0.46414830840152244,
+    "val_acc": 0.9826086956521739,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          110,
+          0
+        ],
+        [
+          4,
+          116
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 2,
+    "optimizer_steps": 4968,
+    "val_balanced_loss": 0.4578521406108683,
+    "val_balanced_accuracy": 0.9833333333333334,
+    "val_smoke_recall": 0.9666666666666667,
+    "selection_loss": 0.4578521406108683,
+    "train_loss": 0.44839030823365883,
+    "train_acc": 0.9999496779388084,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          19872,
+          0
+        ],
+        [
+          2,
+          19870
+        ]
+      ]
+    },
+    "val_loss": 0.45915610168291177,
+    "val_acc": 0.9826086956521739,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          110,
+          0
+        ],
+        [
+          4,
+          116
+        ]
+      ]
+    }
+  },
+  {
+    "epoch": 3,
+    "optimizer_steps": 7452,
+    "val_balanced_loss": 0.4546476531435143,
+    "val_balanced_accuracy": 0.9916666666666667,
+    "val_smoke_recall": 0.9833333333333333,
+    "selection_loss": 0.4546476531435143,
+    "train_loss": 0.4466775648787786,
+    "train_acc": 0.9999496779388084,
+    "train_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          19872,
+          0
+        ],
+        [
+          2,
+          19870
+        ]
+      ]
+    },
+    "val_loss": 0.45577475065770356,
+    "val_acc": 0.991304347826087,
+    "val_confusion_matrix": {
+      "labels": [
+        "non_smoke",
+        "smoke"
+      ],
+      "matrix": [
+        [
+          110,
+          0
+        ],
+        [
+          2,
+          118
+        ]
+      ]
+    }
+  }
+]

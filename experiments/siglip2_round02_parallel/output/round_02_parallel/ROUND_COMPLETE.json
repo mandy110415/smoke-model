@@ -1,0 +1,598 @@
+{
+  "round": 2,
+  "status": "complete",
+  "design": "parallel_old_only_vs_mixed",
+  "old_only_model": "/app/output/round_02_parallel/old_only/best_model",
+  "mixed_model": "/app/output/round_02_parallel/mixed/best_model",
+  "counts": {
+    "old_train": {
+      "non_smoke": 515,
+      "smoke": 560,
+      "total": 1075
+    },
+    "old_val": {
+      "non_smoke": 110,
+      "smoke": 120,
+      "total": 230
+    },
+    "fixed_test": {
+      "non_smoke": 110,
+      "smoke": 120,
+      "total": 230
+    },
+    "hard_train": {
+      "non_smoke": 0,
+      "smoke": 19306,
+      "total": 19306
+    },
+    "hard_val": {
+      "non_smoke": 0,
+      "smoke": 4826,
+      "total": 4826
+    },
+    "hard_total": {
+      "non_smoke": 0,
+      "smoke": 24132,
+      "total": 24132
+    },
+    "mixed_train": {
+      "non_smoke": 515,
+      "smoke": 19866,
+      "total": 20381
+    },
+    "mixed_val": {
+      "non_smoke": 110,
+      "smoke": 4946,
+      "total": 5056
+    }
+  },
+  "results": {
+    "baseline": {
+      "hard_val": {
+        "metric_scope": "smoke_only",
+        "accuracy": 0.9950269374222959,
+        "balanced_accuracy": null,
+        "smoke_precision": null,
+        "smoke_recall": 0.9950269374222959,
+        "smoke_f1": null,
+        "correct": 4802,
+        "total": 4826,
+        "non_smoke_count": 0,
+        "smoke_count": 4826,
+        "non_smoke_to_smoke_rate": null,
+        "smoke_to_non_smoke_rate": 0.004973062577704103,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              4802
+            ]
+          ]
+        },
+        "loss": 0.6147364031660868,
+        "balanced_loss": null
+      },
+      "old_val": {
+        "metric_scope": "binary",
+        "accuracy": 0.9826086956521739,
+        "balanced_accuracy": 0.9833333333333334,
+        "smoke_precision": 1.0,
+        "smoke_recall": 0.9666666666666667,
+        "smoke_f1": 0.9830508474576272,
+        "correct": 226,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.0,
+        "smoke_to_non_smoke_rate": 0.03333333333333333,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              110,
+              0
+            ],
+            [
+              4,
+              116
+            ]
+          ]
+        },
+        "loss": 0.585929885117904,
+        "balanced_loss": 0.5846345169977708
+      },
+      "fixed_test": {
+        "metric_scope": "binary",
+        "accuracy": 0.9869565217391304,
+        "balanced_accuracy": 0.9867424242424243,
+        "smoke_precision": 0.9834710743801653,
+        "smoke_recall": 0.9916666666666667,
+        "smoke_f1": 0.9875518672199171,
+        "correct": 227,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.01818181818181818,
+        "smoke_to_non_smoke_rate": 0.008333333333333333,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              108,
+              2
+            ],
+            [
+              1,
+              119
+            ]
+          ]
+        },
+        "loss": 0.5838796340900919,
+        "balanced_loss": 0.5827510621060025
+      }
+    },
+    "old_only_final_step": {
+      "hard_val": {
+        "metric_scope": "smoke_only",
+        "accuracy": 0.9952341483630336,
+        "balanced_accuracy": null,
+        "smoke_precision": null,
+        "smoke_recall": 0.9952341483630336,
+        "smoke_f1": null,
+        "correct": 4803,
+        "total": 4826,
+        "non_smoke_count": 0,
+        "smoke_count": 4826,
+        "non_smoke_to_smoke_rate": null,
+        "smoke_to_non_smoke_rate": 0.004765851636966432,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              23,
+              4803
+            ]
+          ]
+        },
+        "loss": 0.4762940624172244,
+        "balanced_loss": null
+      },
+      "old_val": {
+        "metric_scope": "binary",
+        "accuracy": 0.9826086956521739,
+        "balanced_accuracy": 0.9833333333333334,
+        "smoke_precision": 1.0,
+        "smoke_recall": 0.9666666666666667,
+        "smoke_f1": 0.9830508474576272,
+        "correct": 226,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.0,
+        "smoke_to_non_smoke_rate": 0.03333333333333333,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              110,
+              0
+            ],
+            [
+              4,
+              116
+            ]
+          ]
+        },
+        "loss": 0.4566293851188991,
+        "balanced_loss": 0.45535865995016966
+      },
+      "fixed_test": {
+        "metric_scope": "binary",
+        "accuracy": 0.9869565217391304,
+        "balanced_accuracy": 0.9871212121212121,
+        "smoke_precision": 0.9915966386554622,
+        "smoke_recall": 0.9833333333333333,
+        "smoke_f1": 0.9874476987447699,
+        "correct": 227,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.00909090909090909,
+        "smoke_to_non_smoke_rate": 0.016666666666666666,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              109,
+              1
+            ],
+            [
+              2,
+              118
+            ]
+          ]
+        },
+        "loss": 0.45313739050989565,
+        "balanced_loss": 0.4522116795633778
+      }
+    },
+    "old_only": {
+      "hard_val": {
+        "metric_scope": "smoke_only",
+        "accuracy": 0.9952341483630336,
+        "balanced_accuracy": null,
+        "smoke_precision": null,
+        "smoke_recall": 0.9952341483630336,
+        "smoke_f1": null,
+        "correct": 4803,
+        "total": 4826,
+        "non_smoke_count": 0,
+        "smoke_count": 4826,
+        "non_smoke_to_smoke_rate": null,
+        "smoke_to_non_smoke_rate": 0.004765851636966432,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              23,
+              4803
+            ]
+          ]
+        },
+        "loss": 0.4762940624172244,
+        "balanced_loss": null
+      },
+      "old_val": {
+        "metric_scope": "binary",
+        "accuracy": 0.9826086956521739,
+        "balanced_accuracy": 0.9833333333333334,
+        "smoke_precision": 1.0,
+        "smoke_recall": 0.9666666666666667,
+        "smoke_f1": 0.9830508474576272,
+        "correct": 226,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.0,
+        "smoke_to_non_smoke_rate": 0.03333333333333333,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              110,
+              0
+            ],
+            [
+              4,
+              116
+            ]
+          ]
+        },
+        "loss": 0.45662938356399535,
+        "balanced_loss": 0.4553586582794334
+      },
+      "fixed_test": {
+        "metric_scope": "binary",
+        "accuracy": 0.9869565217391304,
+        "balanced_accuracy": 0.9871212121212121,
+        "smoke_precision": 0.9915966386554622,
+        "smoke_recall": 0.9833333333333333,
+        "smoke_f1": 0.9874476987447699,
+        "correct": 227,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.00909090909090909,
+        "smoke_to_non_smoke_rate": 0.016666666666666666,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              109,
+              1
+            ],
+            [
+              2,
+              118
+            ]
+          ]
+        },
+        "loss": 0.4531373925831007,
+        "balanced_loss": 0.4522116815501993
+      }
+    },
+    "mixed_final_step": {
+      "hard_val": {
+        "metric_scope": "smoke_only",
+        "accuracy": 0.9997927890592623,
+        "balanced_accuracy": null,
+        "smoke_precision": null,
+        "smoke_recall": 0.9997927890592623,
+        "smoke_f1": null,
+        "correct": 4825,
+        "total": 4826,
+        "non_smoke_count": 0,
+        "smoke_count": 4826,
+        "non_smoke_to_smoke_rate": null,
+        "smoke_to_non_smoke_rate": 0.00020721094073767094,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              4825
+            ]
+          ]
+        },
+        "loss": 0.4668643940942593,
+        "balanced_loss": null
+      },
+      "old_val": {
+        "metric_scope": "binary",
+        "accuracy": 0.991304347826087,
+        "balanced_accuracy": 0.9916666666666667,
+        "smoke_precision": 1.0,
+        "smoke_recall": 0.9833333333333333,
+        "smoke_f1": 0.9915966386554622,
+        "correct": 228,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.0,
+        "smoke_to_non_smoke_rate": 0.016666666666666666,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              110,
+              0
+            ],
+            [
+              2,
+              118
+            ]
+          ]
+        },
+        "loss": 0.45577475065770356,
+        "balanced_loss": 0.4546476531435143
+      },
+      "fixed_test": {
+        "metric_scope": "binary",
+        "accuracy": 0.991304347826087,
+        "balanced_accuracy": 0.9912878787878788,
+        "smoke_precision": 0.9916666666666667,
+        "smoke_recall": 0.9916666666666667,
+        "smoke_f1": 0.9916666666666667,
+        "correct": 228,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.00909090909090909,
+        "smoke_to_non_smoke_rate": 0.008333333333333333,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              109,
+              1
+            ],
+            [
+              1,
+              119
+            ]
+          ]
+        },
+        "loss": 0.4535040391528088,
+        "balanced_loss": 0.4525968343696811
+      }
+    },
+    "mixed": {
+      "hard_val": {
+        "metric_scope": "smoke_only",
+        "accuracy": 0.9997927890592623,
+        "balanced_accuracy": null,
+        "smoke_precision": null,
+        "smoke_recall": 0.9997927890592623,
+        "smoke_f1": null,
+        "correct": 4825,
+        "total": 4826,
+        "non_smoke_count": 0,
+        "smoke_count": 4826,
+        "non_smoke_to_smoke_rate": null,
+        "smoke_to_non_smoke_rate": 0.00020721094073767094,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              4825
+            ]
+          ]
+        },
+        "loss": 0.46686439419306514,
+        "balanced_loss": null
+      },
+      "old_val": {
+        "metric_scope": "binary",
+        "accuracy": 0.991304347826087,
+        "balanced_accuracy": 0.9916666666666667,
+        "smoke_precision": 1.0,
+        "smoke_recall": 0.9833333333333333,
+        "smoke_f1": 0.9915966386554622,
+        "correct": 228,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.0,
+        "smoke_to_non_smoke_rate": 0.016666666666666666,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              110,
+              0
+            ],
+            [
+              2,
+              118
+            ]
+          ]
+        },
+        "loss": 0.45577475998712624,
+        "balanced_loss": 0.4546476624454513
+      },
+      "fixed_test": {
+        "metric_scope": "binary",
+        "accuracy": 0.991304347826087,
+        "balanced_accuracy": 0.9912878787878788,
+        "smoke_precision": 0.9916666666666667,
+        "smoke_recall": 0.9916666666666667,
+        "smoke_f1": 0.9916666666666667,
+        "correct": 228,
+        "total": 230,
+        "non_smoke_count": 110,
+        "smoke_count": 120,
+        "non_smoke_to_smoke_rate": 0.00909090909090909,
+        "smoke_to_non_smoke_rate": 0.008333333333333333,
+        "confusion_matrix": {
+          "labels": [
+            "non_smoke",
+            "smoke"
+          ],
+          "matrix": [
+            [
+              109,
+              1
+            ],
+            [
+              1,
+              119
+            ]
+          ]
+        },
+        "loss": 0.45350404744562894,
+        "balanced_loss": 0.4525968426782073
+      }
+    }
+  },
+  "old_only": {
+    "stage": "A Old-only",
+    "start_model": "/app/start_model",
+    "best_model": "/app/output/round_02_parallel/old_only/best_model",
+    "best_epoch": 3,
+    "best_val_loss": 0.45535865995016966,
+    "selection_metric": "old_val_balanced_loss",
+    "balanced_batch_sampling": true,
+    "class_loss_weights": null,
+    "train_counts": {
+      "non_smoke": 515,
+      "smoke": 560,
+      "total": 1075
+    },
+    "val_counts": {
+      "non_smoke": 110,
+      "smoke": 120,
+      "total": 230
+    },
+    "learning_rate": 5e-06,
+    "max_epochs": 3,
+    "steps_per_epoch": 2484,
+    "total_optimizer_steps": 7452,
+    "best_optimizer_steps": 7452,
+    "batch_size": 16,
+    "weight_decay": 0.0001,
+    "trainable_parameters": 14177280
+  },
+  "mixed": {
+    "stage": "B Mixed",
+    "start_model": "/app/start_model",
+    "best_model": "/app/output/round_02_parallel/mixed/best_model",
+    "best_epoch": 3,
+    "best_val_loss": 0.4546476531435143,
+    "selection_metric": "old_val_balanced_loss",
+    "balanced_batch_sampling": true,
+    "class_loss_weights": null,
+    "train_counts": {
+      "non_smoke": 515,
+      "smoke": 19866,
+      "total": 20381
+    },
+    "val_counts": {
+      "non_smoke": 110,
+      "smoke": 120,
+      "total": 230
+    },
+    "learning_rate": 5e-06,
+    "max_epochs": 3,
+    "steps_per_epoch": 2484,
+    "total_optimizer_steps": 7452,
+    "best_optimizer_steps": 7452,
+    "batch_size": 16,
+    "weight_decay": 0.0001,
+    "trainable_parameters": 14177280
+  },
+  "note": "No model is automatically promoted. Final-step metrics match update budgets; best_model chosen by common old_val."
+}
